@@ -1,5 +1,5 @@
 #arithmetic operators
-a= 9
+a=10
 b=5
 
 print(a+b)
