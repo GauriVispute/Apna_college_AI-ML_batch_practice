@@ -2,6 +2,5 @@
 
 a = float(input("Enter a : "))
 b = float(input("Enter b : "))
-
 average = (a+b)/2
 print("Average : ",average)
